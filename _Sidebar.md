@@ -1,4 +1,7 @@
-SIDEBARING
-WorldHELLOing
-Lrn2Code
-Lrn2Wiki
+* SIDEBARING
+* WorldHELLOing
+* Lrn2Code
+* Lrn2Wiki
+
+`myCodes`
+`hardcodes`
