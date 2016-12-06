@@ -5,11 +5,12 @@
 3. define spread+sauce
 
 ## get saucy
-`def serious_code {`
-`   codez = "SAUCE"`
-`   return codez`
-`}`
-
+```python
+def serious_code {
+   codez = "SAUCE"
+   return codez
+}
+```
 ## sauce-spread
 meh
 
